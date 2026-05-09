@@ -17,19 +17,67 @@
     background-color: beige;
 }
 
+/* ----- HEADER */
+
 .header {
     grid-column-start: 2;
     grid-column-end: 7;
     background-color: aqua;
 }
 
+/* ----- SIDEBAR */
+
 .sidebar {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    padding: 20px;
+
+    color: #eee;
+
     grid-column-start: 1;
     grid-column-end: 2;
     grid-row-start: 1;
     grid-row-end: 7;
     background-color: blueviolet;
 }
+
+.sidebar h2 {
+    margin-bottom: 40px;
+    cursor: pointer;
+}
+
+.navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.navigation ul li {
+    list-style: none;
+}
+
+.navigation ul li a {
+    width: 100%;
+    padding: 10px 12px;
+
+    display: inline-block;
+    text-decoration: none;
+    border-radius: 5px;
+
+    color: #eee;
+    font-size: 1.2rem;
+    transition: .2s ease all;
+}
+
+.navigation ul li a:hover {
+    background-color: #aaa;
+}
+
+.navigation ul li a span {
+    margin-right: 10px;
+}
+
+/* ----- MAIN SECTION */
 
 .main-section {
     grid-column-start: 2;
