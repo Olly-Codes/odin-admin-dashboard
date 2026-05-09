@@ -20,9 +20,92 @@
 /* ----- HEADER */
 
 .header {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+
     grid-column-start: 2;
     grid-column-end: 7;
     background-color: aqua;
+}
+
+.row-1 {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    /* background-color: red; */
+}
+
+.search-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-column-start: 1;
+    grid-column-end: 5;
+}
+
+.search-wrapper span {
+    margin-right: 10px;
+}
+
+#search {
+    width: 520px;
+    border-radius: 10px;
+    padding: 2px;
+    padding-left: 10px;
+    background-color: #eee;
+    outline: transparent;
+    border: none;
+}
+
+.profile-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    grid-column-start: 5;
+    grid-column-end: 7;
+}
+
+.icon-wrapper {
+    width: 40px;
+    height: 40px;
+    background-color: #eee;
+    border-radius: 50%;
+}
+
+.row-2 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.greeting-wrapper {
+    width: 350px;
+    display: flex;
+    align-items: center;
+}
+
+.greet-icon-wrapper {
+    width: 50px;
+    height: 50px;
+    background-color: #eee;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+
+.buttons-wrapper {
+    width: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.buttons-wrapper .btn {
+    padding: 10px 25px;
+    border-radius: 16px;
+    outline: transparent;
+    border: none;
+    cursor: pointer;
+    transition: .2s ease all;
 }
 
 /* ----- SIDEBAR */
