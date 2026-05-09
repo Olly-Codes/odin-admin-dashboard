@@ -163,9 +163,51 @@
 /* ----- MAIN SECTION */
 
 .main-section {
+    display: grid;
+    grid-template-columns: 1fr auto;
+
     grid-column-start: 2;
     grid-column-end: 7;
     grid-row-start: 2;
     grid-row-end: 7;
     background-color: brown;
+}
+
+.projects-wrapper {
+    display: grid;
+    grid-template-columns: 400px 400px;
+    grid-template-rows: 20px 200px;
+    grid-auto-rows: 200px;
+    padding: 20px 0 20px 20px;
+    gap: 20px;
+    background-color: yellow;
+}
+
+.projects-wrapper h3 {
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+
+.project {
+    width: 100%;
+    padding: 20px;
+    border-left: 5px solid dodgerblue;
+    border-radius: 5px;
+    background-color: #eee;
+
+    display: grid;
+    grid-template-rows: 1fr auto;
+}
+
+.project-title {
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.project-icons {
+    width: 100%;
+    display: flex;
+    justify-content: right;
+    gap: 10px;
+    cursor: pointer;
 }
