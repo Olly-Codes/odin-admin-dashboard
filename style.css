@@ -86,7 +86,7 @@
 .icon-wrapper {
     width: 40px;
     height: 40px;
-    background-color: #eee;
+    background: url("Assets/doggo.jpg") center / cover no-repeat;
     border-radius: 50%;
 }
 
@@ -104,7 +104,7 @@
 .greet-icon-wrapper {
     width: 50px;
     height: 50px;
-    background-color: #eee;
+    background: url("Assets/doggo.jpg") center / cover no-repeat;
     border-radius: 50%;
     margin-right: 20px;
 }
@@ -296,7 +296,7 @@ hr {
 .person-icon {
     width: 40px;
     height: 40px;
-    background-color: #eee;
+    background: url("Assets/doggo.jpg") center / cover no-repeat;
     border-radius: 50%;
     margin-right: 10px;
 }
