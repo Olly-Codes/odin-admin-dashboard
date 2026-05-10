@@ -33,6 +33,7 @@
     grid-template-rows: repeat(6, 1fr);
 
     background-color: beige;
+    /* overflow: hidden; */
 }
 
 /* ----- HEADER */
@@ -202,6 +203,7 @@
     grid-row-start: 2;
     grid-row-end: 7;
     background-color: var(--main-section);
+    overflow: hidden;
 }
 
 .projects-wrapper {
@@ -211,6 +213,7 @@
     grid-auto-rows: 200px;
     padding: 20px 0px 20px 20px;
     gap: 20px;
+    overflow: auto;
 }
 
 .projects-wrapper h3 {
